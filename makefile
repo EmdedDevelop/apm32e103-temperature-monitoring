@@ -5,7 +5,7 @@ OBJCOPY = arm-none-eabi-objcopy
 SIZE    = arm-none-eabi-size
 
 # Имя и структура проекта
-TARGET     = apm32_tempsens
+TARGET     = apm32_temp_monitor
 SRC_DIR    = src
 INC_DIR    = include
 LINKER_DIR = linker
